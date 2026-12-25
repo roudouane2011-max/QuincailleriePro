@@ -1,0 +1,226 @@
+﻿=== PROJECT TREE ===
+.gitignore
+generate-pdf-report.js
+generate-pkg11-pdf.js
+generate-pkg12-pdf.js
+main.log
+package-lock.json
+package.json
+render-receipt.js
+report-pkg11.html
+report-pkg12.html
+tsconfig.json
+tsconfig.main.json
+vite.config.ts
+docs\RETAIL_MASTER_LAW.md
+docs\pipeline\REQ-2026-009\TUNNEL-INTEGRATION.md
+docs\pipeline\REQ-2026-009\UI-AUDIT.md
+docs\pipeline\REQ-2026-009\UI-VERIFICATION.md
+installer\QuincailleriePro.iss
+screenshots\package10_physical_thermal_receipt.png
+screenshots\package1_dashboard.png
+screenshots\package1_login.png
+screenshots\package2_change_password.png
+screenshots\package2_checkout.png
+screenshots\package2_pos.png
+screenshots\package2_receipt.png
+screenshots\package3_customers_list.png
+screenshots\package3_customer_ledger.png
+screenshots\package3_debt_settlement_dialog.png
+screenshots\package3_voucher_receipt.png
+screenshots\package4_inventory_list.png
+screenshots\package4_product_card.png
+screenshots\package4_stock_adjustment.png
+screenshots\package4_stock_movements.png
+screenshots\package5_parked_tickets_modal.png
+screenshots\package5_pos_cart_before_park.png
+screenshots\package5_pos_cart_recalled.png
+screenshots\package5_receipt_after_recall.png
+screenshots\package6_invoice_ocr_split.png
+screenshots\package6_purchases_list.png
+screenshots\package6_suppliers_list.png
+screenshots\package6_supplier_ledger.png
+screenshots\package7_expenses_initial_list.png
+screenshots\package7_expenses_list_after_submit.png
+screenshots\package7_expense_modal_filled.png
+screenshots\package7_pos_cash_pill_sync.png
+screenshots\package8_close_session_modal_variance.png
+screenshots\package8_income_statement.png
+screenshots\package8_pos_session_closed.png
+screenshots\package8_session_status_open.png
+screenshots\package8_supplier_ledger_tva_adjusted.png
+screenshots\package8_zakat_calculator.png
+screenshots\package8_zreport_thermal_preview.png
+screenshots\package9_android_login.png
+screenshots\package9_lan_server_hub.png
+screenshots\package9_pos_after_android_sale.png
+screenshots\pkg11_01_dashboard_dark.png
+screenshots\pkg11_01_dashboard_light.png
+screenshots\pkg11_02_pos_dark.png
+screenshots\pkg11_02_pos_light.png
+screenshots\pkg11_03_inventory_dark.png
+screenshots\pkg11_03_inventory_light.png
+screenshots\pkg11_04_customers_dark.png
+screenshots\pkg11_04_customers_light.png
+screenshots\pkg11_05_suppliers_dark.png
+screenshots\pkg11_05_suppliers_light.png
+screenshots\pkg11_06_purchases_dark.png
+screenshots\pkg11_06_purchases_light.png
+screenshots\pkg11_07_expenses_dark.png
+screenshots\pkg11_07_expenses_light.png
+screenshots\pkg11_08_reports_dark.png
+screenshots\pkg11_08_reports_light.png
+screenshots\pkg11_09_lan_dark.png
+screenshots\pkg11_09_lan_light.png
+screenshots\pkg11_10_settings_dark.png
+screenshots\pkg11_10_settings_light.png
+screenshots\pkg11_11_delete_blocked_modal.png
+screenshots\pkg11_12_delete_zero_trace_modal.png
+screenshots\pkg12_01_desktop_login_password.png
+screenshots\pkg12_02_desktop_login_qr.png
+screenshots\pkg12_03_desktop_pos_logged_in.png
+screenshots\pkg12_04_desktop_lan_pairing_qr.png
+screenshots\pkg12_05_desktop_settings_pairing_qr.png
+screenshots\pkg12_06_desktop_pos_sale_ingested.png
+screenshots\pkg12_07_desktop_reports_updated.png
+screenshots\pkg12_08_phone_login_qr_btn.png
+screenshots\pkg12_09_phone_qr_camera_viewfinder.png
+screenshots\pkg12_10_phone_qr_approval_modal.png
+screenshots\pkg12_11_phone_sale_success.png
+screenshots\vip_01_dashboard_dark.png
+screenshots\vip_01_dashboard_light.png
+screenshots\vip_02_pos_dark.png
+screenshots\vip_02_pos_light.png
+screenshots\vip_03_inventory_dark.png
+screenshots\vip_03_inventory_light.png
+screenshots\vip_04_customers_dark.png
+screenshots\vip_04_customers_light.png
+screenshots\vip_05_cash_dark.png
+screenshots\vip_05_cash_light.png
+screenshots\vip_06_lan_tunnel.png
+screenshots\vip_07_settings_tunnel.png
+src\main\main.ts
+src\main\auth\auth-service.ts
+src\main\customers\customer-service.ts
+src\main\db\database.ts
+src\main\db\migrations\V001__init_core.sql
+src\main\db\migrations\V002__products.sql
+src\main\db\migrations\V003__inventory.sql
+src\main\db\migrations\V004__sales.sql
+src\main\db\migrations\V005__purchases.sql
+src\main\db\migrations\V006__finance.sql
+src\main\db\migrations\V007__seed_data.sql
+src\main\expenses\expenses-service.ts
+src\main\inventory\inventory-service.ts
+src\main\ipc\auth-ipc.ts
+src\main\ipc\cash-ipc.ts
+src\main\ipc\customer-ipc.ts
+src\main\ipc\db-ipc.ts
+src\main\ipc\expenses-ipc.ts
+src\main\ipc\inventory-ipc.ts
+src\main\ipc\lan-ipc.ts
+src\main\ipc\license-ipc.ts
+src\main\ipc\pos-ipc.ts
+src\main\ipc\purchases-ipc.ts
+src\main\ipc\reports-ipc.ts
+src\main\ipc\settings-ipc.ts
+src\main\lan\lan-server.ts
+src\main\licensing\hardware-id.ts
+src\main\licensing\license-public.pem
+src\main\licensing\license-service.ts
+src\main\pos\pos-service.ts
+src\main\pos\print-service.ts
+src\main\purchases\purchases-service.ts
+src\main\reports\reports-service.ts
+src\main\sales\parked-sales-service.ts
+src\preload\electron-api.d.ts
+src\preload\preload.ts
+src\renderer\App.tsx
+src\renderer\index.html
+src\renderer\main.tsx
+src\renderer\vite-env.d.ts
+src\renderer\assets\fonts\Almarai-Bold.ttf
+src\renderer\assets\fonts\Almarai-ExtraBold.ttf
+src\renderer\assets\fonts\Almarai-Light.ttf
+src\renderer\assets\fonts\Almarai-Regular.ttf
+src\renderer\components\CashView.tsx
+src\renderer\components\ChangePasswordModal.tsx
+src\renderer\components\CheckoutModal.tsx
+src\renderer\components\CloseSessionModal.tsx
+src\renderer\components\ConfirmDeleteModal.tsx
+src\renderer\components\CustomerEditModal.tsx
+src\renderer\components\CustomerLedgerModal.tsx
+src\renderer\components\CustomersView.tsx
+src\renderer\components\DashboardView.tsx
+src\renderer\components\DebtSettlementModal.tsx
+src\renderer\components\ExpenseModal.tsx
+src\renderer\components\ExpensesView.tsx
+src\renderer\components\InventoryView.tsx
+src\renderer\components\InvoiceOcrModal.tsx
+src\renderer\components\LanSyncView.tsx
+src\renderer\components\LicenseModal.tsx
+src\renderer\components\LoginView.tsx
+src\renderer\components\MainShell.tsx
+src\renderer\components\ParkedSalesModal.tsx
+src\renderer\components\PosView.tsx
+src\renderer\components\ProductEditModal.tsx
+src\renderer\components\PurchaseReceiptModal.tsx
+src\renderer\components\PurchasesView.tsx
+src\renderer\components\ReceiptPreviewModal.tsx
+src\renderer\components\ReportsView.tsx
+src\renderer\components\SettingsView.tsx
+src\renderer\components\StockAdjustmentModal.tsx
+src\renderer\components\StockMovementsModal.tsx
+src\renderer\components\SupplierEditModal.tsx
+src\renderer\components\SupplierLedgerModal.tsx
+src\renderer\components\SuppliersView.tsx
+src\renderer\components\VoucherPreviewModal.tsx
+src\renderer\components\ZReportModal.tsx
+src\renderer\tokens\fonts.css
+src\renderer\tokens\tokens.css
+
+=== PACKAGE.JSON ===
+{
+  "name": "quincailleriepro-electron",
+  "version": "1.0.2",
+  "description": "QuincailleriePro Desktop â€” Commercial ERP & POS (Electron Client)",
+  "main": "dist/main/main/main.js",
+  "scripts": {
+    "dev:renderer": "vite",
+    "build:renderer": "vite build",
+    "build:main": "tsc -p tsconfig.main.json && node -e \"const fs=require('fs'); fs.cpSync('src/main/db/migrations', 'dist/main/main/db/migrations', {recursive: true}); fs.copyFileSync('src/main/licensing/license-public.pem', 'dist/main/main/licensing/license-public.pem');\"",
+    "build": "npm run build:renderer && npm run build:main",
+    "start": "electron dist/main/main/main.js",
+    "app": "npm run build && electron dist/main/main/main.js"
+  },
+  "keywords": [
+    "quincailleriepro",
+    "pos",
+    "erp",
+    "elgoleadev",
+    "electron"
+  ],
+  "author": "EL GOLEA DEV",
+  "license": "PROPRIETARY",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "electron": "^45.2.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6"
+  },
+  "dependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/qrcode": "^1.5.6",
+    "bcryptjs": "^3.0.3",
+    "lucide-react": "^1.70.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
+
+
+=== AGENTS & SKILLS ===

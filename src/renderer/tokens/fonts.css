@@ -1,0 +1,41 @@
+/* ==========================================================================
+   QuincailleriePro — Offline Typography Standard
+   EL GOLEA DEV — MASTER DESIGN SYSTEM 2.0
+   Font Family: Almarai-only (Constitution Article 7 & Owner Ruling)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Almarai';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../assets/fonts/Almarai-Light.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Almarai';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/Almarai-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Almarai';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/Almarai-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Almarai';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../assets/fonts/Almarai-ExtraBold.ttf') format('truetype');
+}
+
+body, button, input, select, textarea {
+  font-family: 'Almarai', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
